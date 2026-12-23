@@ -1,1 +1,31 @@
-
+{
+  "name": "Starlight",
+  "widgets": "Fusion",
+  "qssFilePath": "themeStyle.css",
+  "colors": {
+    "Window": "#080D1C",
+    "WindowText": "#F2F6FF",
+    "Base": "#0B1226",
+    "AlternateBase": "#101A32",
+    "ToolTipBase": "#101A32",
+    "ToolTipText": "#F2F6FF",
+    "Text": "#E3EAFB",
+    "Button": "#101A32",
+    "ButtonText": "#F2F6FF",
+    "BrightText": "#FF9DB0",
+    "Link": "#75BFFF",
+    "Highlight": "#2C4788",
+    "HighlightedText": "#F2F6FF",
+    "fadeColor": "#101A32",
+    "fadeAmount": 0.5
+  },
+  "logColors": {
+    "Message": "#E3EAFB",
+    "Launcher": "#A99BFF",
+    "Debug": "#8FA6D0",
+    "Warning": "#FFD9A0",
+    "Error": "#FF9DB0",
+    "Fatal": "#F2F6FF",
+    "FatalHighlight": "#7A2A48"
+  }
+}

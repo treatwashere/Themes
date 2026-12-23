@@ -1,1 +1,16 @@
+[Icon Theme]
+Name=Starlight
+Comment=Night-sky icons in celestial blue, lavender and starlight white
+Inherits=multimc
+Directories=scalable,scalable/instances
 
+[scalable]
+Size=48
+Type=Scalable
+MinSize=8
+MaxSize=512
+
+[scalable/instances]
+Size=256
+MinSize=16
+MaxSize=256

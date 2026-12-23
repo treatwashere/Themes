@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+<!--
+SPDX-FileCopyrightText: 2026 treatwashere
+SPDX-License-Identifier: MIT
+-->
+<defs>
+<linearGradient id="s" gradientUnits="userSpaceOnUse" x1="6" y1="4" x2="42" y2="44"><stop offset="0" stop-color="#8CCBFF"/><stop offset="0.45" stop-color="#75BFFF"/><stop offset="1" stop-color="#A99BFF"/></linearGradient>
+<linearGradient id="f" gradientUnits="userSpaceOnUse" x1="8" y1="4" x2="40" y2="44"><stop offset="0" stop-color="#1A2C5C"/><stop offset="1" stop-color="#2E2D6B"/></linearGradient>
+</defs>
+<path d="M10 6h18a4 4 0 0 1 4 4v18a4 4 0 0 1 -4 4h-18a4 4 0 0 1 -4 -4v-18a4 4 0 0 1 4 -4z" fill="none" stroke="#A99BFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M19 15h19a4 4 0 0 1 4 4v19a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-19a4 4 0 0 1 4 -4z" fill="url(#f)" stroke="url(#s)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M28.50 21.00L30.14 26.86L36.00 28.50L30.14 30.14L28.50 36.00L26.86 30.14L21.00 28.50L26.86 26.86z" fill="#F2F6FF"/>
+</svg>

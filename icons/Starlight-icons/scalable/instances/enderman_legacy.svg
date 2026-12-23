@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+<!--
+SPDX-FileCopyrightText: 2026 treatwashere
+SPDX-License-Identifier: MIT
+-->
+<defs>
+<linearGradient id="s" gradientUnits="userSpaceOnUse" x1="6" y1="4" x2="42" y2="44"><stop offset="0" stop-color="#8CCBFF"/><stop offset="0.45" stop-color="#75BFFF"/><stop offset="1" stop-color="#A99BFF"/></linearGradient>
+<linearGradient id="f" gradientUnits="userSpaceOnUse" x1="8" y1="4" x2="40" y2="44"><stop offset="0" stop-color="#1A2C5C"/><stop offset="1" stop-color="#2E2D6B"/></linearGradient>
+</defs>
+<path d="M24 4c10 0 16 9 16 20s-6 20-16 20S8 35 8 24 14 4 24 4z" fill="url(#f)" stroke="url(#s)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M24 12c6 0 9.500 5 9.500 12S30 36 24 36s-9-4-9-10 3.500-8.500 8-8.500 5.500 3 5.500 6" fill="none" stroke="#A99BFF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M23.00 20.00L24.10 23.90L28.00 25.00L24.10 26.10L23.00 30.00L21.90 26.10L18.00 25.00L21.90 23.90z" fill="#F2F6FF"/>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+<!--
+SPDX-FileCopyrightText: 2026 treatwashere
+SPDX-License-Identifier: MIT
+-->
+<defs>
+<linearGradient id="s" gradientUnits="userSpaceOnUse" x1="6" y1="4" x2="42" y2="44"><stop offset="0" stop-color="#8CCBFF"/><stop offset="0.45" stop-color="#75BFFF"/><stop offset="1" stop-color="#A99BFF"/></linearGradient>
+<linearGradient id="f" gradientUnits="userSpaceOnUse" x1="8" y1="4" x2="40" y2="44"><stop offset="0" stop-color="#1A2C5C"/><stop offset="1" stop-color="#2E2D6B"/></linearGradient>
+</defs>
+<path d="M37.0 24.0L43.0 24.0" fill="none" stroke="#A99BFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M34.5 31.6L39.4 35.2" fill="none" stroke="#75BFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M28.0 36.4L29.9 42.1" fill="none" stroke="#A99BFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M20.0 36.4L18.1 42.1" fill="none" stroke="#75BFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M13.5 31.6L8.6 35.2" fill="none" stroke="#A99BFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M11.0 24.0L5.0 24.0" fill="none" stroke="#75BFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M13.5 16.4L8.6 12.8" fill="none" stroke="#A99BFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M20.0 11.6L18.1 5.9" fill="none" stroke="#75BFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M28.0 11.6L29.9 5.9" fill="none" stroke="#A99BFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M34.5 16.4L39.4 12.8" fill="none" stroke="#75BFFF" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M15.00 24.00a9 9 0 1 0 18 0a9 9 0 1 0 -18 0z" fill="url(#f)" stroke="url(#s)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M24.00 16.00L25.75 22.25L32.00 24.00L25.75 25.75L24.00 32.00L22.25 25.75L16.00 24.00L22.25 22.25z" fill="#F2F6FF"/>
+</svg>
